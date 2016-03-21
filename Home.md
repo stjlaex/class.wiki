@@ -8,6 +8,14 @@
 
 Classis Ansible provides an empty database for production and an example database for development. Please go to the related sections for more details.
 
+[Installation](https://github.com/LearningData/class/wiki/Installation)
+
+[Deployment](https://github.com/LearningData/class/wiki/Deployment)
+
+## Development
+
+[Development](https://github.com/LearningData/class/wiki/Development)
+
 ## Usage
 
 To get started with Classis you can follow the tutorials provided in [Classis Support Center](http://learningdata.ie/classis-school-information-management-system/help-centre/directory/).
