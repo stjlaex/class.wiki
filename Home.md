@@ -1,8 +1,12 @@
 # Welcome to the class wiki!
 
-## Installation
+## Installation and deployment
 
-Classis Ansible provides an empty database for production and an example database for development.
+Classis Ansible provides an empty database for production and an example database for development. Please go to the related sections for more details.
+
+## Usage
+
+To get started with Classis you can follow the tutorials provided in [Classis Support Center](http://learningdata.ie/classis-school-information-management-system/help-centre/directory/).
 
 ## Fail2Ban for DDOS attacks
 
